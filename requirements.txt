@@ -61,7 +61,7 @@ typing-inspection==0.4.1
 typing_extensions==4.14.0
 tzdata==2025.2
 universal_pathlib==0.2.6
-urllib3==2.5.0
+urllib3==2.6.0
 uvicorn==0.34.3
 uvloop==0.21.0
 watchdog==5.0.3
